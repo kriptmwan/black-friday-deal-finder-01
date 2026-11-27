@@ -4,7 +4,7 @@
 
 # Salehound — Black Friday 2026 Deal Finder
 
-A static deal-finder site for the [make.fun Black Friday deal finder bounty](https://make.fun/bounty/black-friday-deal-finder-01): 24 real Black Friday / Cyber Monday 2026 deals, each checked live on 27 Nov 2026, with its store, store link, sale price, usual price, discount and check time — plus an honest verdict on every price.
+A static deal-finder site for the [make.fun Black Friday deal finder bounty](https://make.fun/bounty/black-friday-deal-finder-01): 36 real Black Friday / Cyber Monday 2026 deals, each checked live on 27 Nov 2026, with its store, store link, sale price, usual price, discount and check time — plus an honest verdict on every price.
 
 ## What it does
 
@@ -17,7 +17,7 @@ A static deal-finder site for the [make.fun Black Friday deal finder bounty](htt
 
 ## The deals
 
-24 deals across Audio, Laptops, Phones, Storage, TVs, Gaming, Vacuums, Home & Kitchen and Toys, from Amazon, Best Buy, Walmart and Target. Every price was read on 27 Nov 2026 from a deals roundup that names the store (Benzinga via TradingView, Black Friday Deals Diary, USA Today, Target/Walmart Black Friday roundups via ShoppersShop, BuyVia). Store links go to each store's own search for that exact product. Prices move all day on Black Friday — the site says to confirm at checkout.
+36 deals across Audio, Laptops, Phones, Storage, TVs, Gaming, Vacuums, Home & Kitchen, Toys, Wearables, Tablets, Smart Home, PC Parts and Hobby, from Amazon, Best Buy, Walmart, Target and Newegg. Every price was read on 27 Nov 2026 from a deals roundup that names the store (Benzinga via TradingView, Black Friday Deals Diary, USA Today, Target/Walmart Black Friday roundups via ShoppersShop, BuyVia). Store links go to each store's own search for that exact product. Prices move all day on Black Friday — the site says to confirm at checkout.
 
 ## Run it
 

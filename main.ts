@@ -1,6 +1,6 @@
 // Salehound — Black Friday 2026 deal finder entry (Node 22, standard library
 // only). The site is this directory's app/ folder: plain static files a
-// browser opens at app/index.html (ES modules + CSS, no build step), its 24
+// browser opens at app/index.html (ES modules + CSS, no build step), its 36
 // deals held in its own file app/deals.js, each checked live on 27 Nov 2026
 // with its store link, sale price, usual price, discount and check time.
 // Nothing the site runs, styles or shows loads over the network, and every
